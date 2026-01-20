@@ -1,0 +1,346 @@
+/* Shared Styles - Used by both PackagePickup and PackageDropoff */
+
+/* Test Buttons - Outside 4:3 screen area */
+.dhl-test-buttons-outside {
+  position: fixed;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 100;
+}
+
+.dhl-test-button {
+  padding: 12px 24px;
+  border: 2px solid #999;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dhl-test-button-valid {
+  background: #d4f4dd;
+  border-color: #4caf50;
+  color: #2e7d32;
+}
+
+.dhl-test-button-invalid {
+  background: #ffebee;
+  border-color: #f44336;
+  color: #c62828;
+}
+
+.dhl-test-button-valid-code {
+  background: #e3f2fd;
+  border-color: #2196f3;
+  color: #1565c0;
+}
+
+/* Popup Overlay */
+.dhl-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.dhl-popup-content {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.dhl-popup-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #DC0032;
+  margin: 0 0 30px 0;
+  text-align: center;
+}
+
+.dhl-popup-close {
+  background: #DC0032;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 32px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.dhl-popup-buttons {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+  justify-content: center;
+}
+
+.dhl-popup-button {
+  padding: 12px 40px;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  min-width: 100px;
+}
+
+.dhl-popup-button-yes {
+  background: #DC0032;
+  color: white;
+}
+
+.dhl-popup-button-no {
+  background: #808080;
+  color: white;
+}
+
+/* Unknown Code Popup */
+.dhl-popup-content.dhl-unknown-code-popup {
+  max-width: 650px; /* Wider to accommodate larger konrad image */
+}
+
+.dhl-unknown-code-popup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.dhl-unknown-code-message {
+  font-size: 18px;
+  color: #1a1a1a;
+  margin: 0 0 20px 0;
+}
+
+.dhl-konrad-image {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin: 20px 0;
+  object-fit: contain;
+}
+
+.dhl-balls-image {
+  width: 100%;
+  max-width: 392px;
+  height: auto;
+  margin: 20px 0;
+  object-fit: contain;
+}
+
+.dhl-unknown-code-location {
+  font-size: 16px;
+  color: #666;
+  margin: 0 0 30px 0;
+  line-height: 1.6;
+}
+
+/* Help Screen */
+.dhl-help-screen {
+  flex: 1;
+  padding: 40px 60px;
+  overflow-y: auto;
+  background: white;
+}
+
+.dhl-help-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 40px 0;
+  text-align: left;
+}
+
+.dhl-help-section-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 40px 0 20px 0;
+  text-align: left;
+}
+
+.dhl-help-faq-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.dhl-help-faq-item {
+  background: #f5f5f5;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dhl-help-faq-item p {
+  font-size: 18px;
+  color: #1a1a1a;
+  margin: 0;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.dhl-help-chat-support {
+  background: #f5f5f5;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 30px;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+}
+
+.dhl-help-chat-text-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dhl-help-chat-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #666;
+  margin: 0;
+  text-align: left;
+}
+
+.dhl-help-chat-url {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+  text-align: left;
+}
+
+.dhl-help-chat-qr-text {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+  text-align: left;
+}
+
+.dhl-help-qr-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dhl-help-qr-code {
+  width: auto;
+  height: 150px;
+  object-fit: contain;
+}
+
+/* Progress Indicator */
+.dhl-progress-indicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 40px;
+  background: #f5f5f5;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.dhl-progress-steps {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+  z-index: 2;
+}
+
+.dhl-progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dhl-progress-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  color: #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  border: 3px solid #e0e0e0;
+}
+
+.dhl-progress-step.active .dhl-progress-circle {
+  background: #FFCC00;
+  color: #1a1a1a;
+  border-color: #FFCC00;
+}
+
+.dhl-progress-step.current .dhl-progress-circle {
+  background: #DC0032;
+  color: white;
+  border-color: #DC0032;
+  box-shadow: 0 2px 8px rgba(220, 0, 50, 0.4);
+}
+
+.dhl-progress-line {
+  width: 100%;
+  max-width: 600px;
+  height: 4px;
+  background: #e0e0e0;
+  border-radius: 2px;
+  margin-top: -18px;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.dhl-progress-fill {
+  height: 100%;
+  background: #FFCC00;
+  border-radius: 2px;
+}
+
+.dhl-progress-text {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+/* Locker Highlight Animation */
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.9), 0 0 40px rgba(0, 0, 0, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(0, 0, 0, 1), 0 0 60px rgba(0, 0, 0, 0.8), 0 0 80px rgba(0, 0, 0, 0.4);
+  }
+  100% {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.9), 0 0 40px rgba(0, 0, 0, 0.6);
+  }
+}
